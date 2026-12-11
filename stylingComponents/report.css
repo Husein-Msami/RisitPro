@@ -1,0 +1,53 @@
+.report-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    width: 94%;
+    margin: 0 auto;
+}
+
+.report-action::part(button),
+.report-action::part(base) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font: inherit;
+    color: var(--primary-soft);
+    background: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: 0.5rem;
+    padding: 0.625rem 1rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.report-action wa-icon {
+    font-size: 1rem;
+}
+
+.report-action:hover::part(button),
+.report-action:hover::part(base),
+.report-action:focus-visible::part(button),
+.report-action:focus-visible::part(base) {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.report-chart-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 1.25rem;
+    width: 94%;
+    margin: 0 auto;
+}
+
+.report-chart-container > .chart-card {
+    flex: 1 1 24rem;
+    min-width: 0;
+}
+
+@media (max-width: 687px) {
+    .report-chart-container {
+        flex-direction: column;
+    }
+}

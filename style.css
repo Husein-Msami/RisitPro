@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Google+Sans+Flex:opsz,wght@1..144,1..1000&family=Jost:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans Flex", sans-serif;
+}
+
+body{
+  background: var(--bg);
+}
+
+:root {
+  /* Brand */
+  --primary: #4f46e5;
+  --primary-dark: #4338ca;
+  --primary-soft: #eef2ff;
+
+  /* Neutral */
+  --ink: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --bg: #f8fafc;
+  --card: #ffffff;
+
+  /* Hali */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+
+  /* Gradients */
+  --grad-logo:   linear-gradient(135deg, var(--accent), var(--success));
+  --grad-invoice: linear-gradient(120deg, var(--ink), var(--primary-dark));
+  --grad-hero:   linear-gradient(140deg, var(--ink), var(--primary-dark));
+  --grad-card:   linear-gradient(135deg, var(--primary), var(--ink));
+  --grad-bar:    linear-gradient(var(--accent), var(--primary-dark));
+}
+
+[data-theme="dark"] {
+  --bg: #0b1120;
+  --card: #151e32;
+  --border: #26324a;
+  --ink: #f1f5f9;
+  --muted: #94a3b8;
+}
+
+.pill-ok   { color: var(--success); background: color-mix(in srgb, var(--success) 15%, transparent); }
+.pill-wait { color: var(--warning); background: color-mix(in srgb, var(--warning) 15%, transparent); }
+.pill-late { color: var(--danger);  background: color-mix(in srgb, var(--danger) 15%, transparent); }
+
+/* Dark mode */
+[data-theme="dark"] {
+  --bg: #0b1120;
+  --card: #151e32;
+  --sidebar: #020617;
+  --border: #26324a;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+}
+
+
+
+
+
+
+.invoice {
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --card: #ffffff;
+  background: var(--card);
+  color: var(--text);
+}
+@media print {
+  body { background: #fff; }
+  .sidebar, #themeBtn { display: none; }
+}
+

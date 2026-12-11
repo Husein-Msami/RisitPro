@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../stylingComponents/Dashboard.css">
+    <link rel="stylesheet" href="../stylingComponents/Invoice.css">
+
+    <!-- Required: default theme + autoloader -->
+    <link rel="stylesheet" href="https://ka-f.webawesome.com/webawesome@3.15.0/styles/themes/default.css" />
+    <script type="module" src="https://ka-f.webawesome.com/webawesome@3.15.0/webawesome.loader.js"></script>
+
+    <!-- Recommended: utility classes ("CSS Utilities") -->
+    <link rel="stylesheet" href="https://ka-f.webawesome.com/webawesome@3.15.0/styles/utilities.css" />
+
+    <!-- Optional: CSS reset ("Native Styles") -->
+    <link rel="stylesheet" href="https://ka-f.webawesome.com/webawesome@3.15.0/styles/native.css" />
+
+
+
+    <title>New Invoice | RisitPro</title>
+</head>
+
+<body>
+    <div class="dashboard">
+        <div class="dashboard_wraper">
+            <div class="grid">
+                <div class="left_side">
+                    <div class="asideWra">
+                        <div class="logo">
+                            <wa-icon id="logo-icon" class="logo-icon" name="chart-line"></wa-icon>
+                            <span>RisitPro</span>
+                        </div>
+                        <div class="links">
+                            <a id="nav-dashboard" class="LinksButtons align-start" href="../index.html"
+                                aria-label="Dashboard">
+                                <wa-icon class="icons" name="house"></wa-icon>
+                                Dashboard
+                            </a>
+                            <a id="nav-invoices" class="LinksButtons align-start" href="./invoices.html"
+                                aria-label="Invoices" aria-current="page">
+                                <wa-icon class="icons" name="file-invoice"></wa-icon>
+                                Invoices
+                            </a>
+                            <a id="nav-receipts" class="LinksButtons" href="./receipt.html" aria-label="Receipts">
+                                <wa-icon class="icons" name="receipt"></wa-icon>
+                                Receipts
+                            </a>
+                            <a id="nav-customers" class="LinksButtons align-start" href="./wateja.html"
+                                aria-label="Customers">
+                                <wa-icon class="icons" name="users"></wa-icon>
+                                Customers
+                            </a>
+                            <a id="nav-products" class="LinksButtons align-start" href="./product.html"
+                                aria-label="Products">
+                                <wa-icon class="icons" name="box"></wa-icon>
+                                Products
+                            </a>
+                            <a id="nav-reports" class="LinksButtons" href="./riport.html" aria-label="Reports">
+                                <wa-icon class="icons" name="file"></wa-icon>
+                                Reports
+                            </a>
+                            <a id="nav-settings" class="LinksButtons align-start" href="./settings.html"
+                                aria-label="Settings">
+                                <wa-icon class="icons" name="gear"></wa-icon>
+                                Settings
+                            </a>
+
+
+                        </div>
+                        <div class="asideFooter">
+                            <wa-card class="brand-card card">
+                                <div slot="header">George Shop</div>
+                                Dar es salaam , Tanzania
+                            </wa-card>
+                        </div>
+                    </div>
+                    <wa-button id="menu-toggle" class="menu-toggle" appearance="plain" size="s"
+                        aria-label="Collapse menu" aria-expanded="true">
+                        <wa-icon class="menu-toggle-icon" name="bars"></wa-icon>
+                    </wa-button>
+                </div>
+                <div class="right_side">
+                    <div class="top">
+
+                        <div class="text">
+                            <h3>Create Invoice</h3>
+                            <p class="dates">Prepare a new invoice for your customer</p>
+                        </div>
+                        <a class="new-invoice-button" href="./invoices.html">
+                            <wa-icon name="arrow-left"></wa-icon>
+                            All Invoices
+                        </a>
+
+                    </div>
+                    <main class="dashboard-content">
+                        <form id="invoice-form" class="invoice-create-card invoice-creator">
+                            <div class="data-table-header invoice-create-heading">
+                                <div>
+                                    <h2>New Invoice</h2>
+                                    <p>Enter customer details and add one or more items.</p>
+                                </div>
+                                <span class="chart-period" id="invoice-number-badge">Draft</span>
+                            </div>
+
+                                <section class="invoice-form-section" aria-labelledby="invoice-details-title">
+                                    <h3 id="invoice-details-title">Invoice details</h3>
+                                    <div class="invoice-form-grid">
+                                        <label class="invoice-field">
+                                            <span>Invoice number</span>
+                                            <input id="invoice-number" name="invoiceNumber" type="text" readonly>
+                                        </label>
+                                        <label class="invoice-field">
+                                            <span>Invoice date</span>
+                                            <input id="invoice-date" name="invoiceDate" type="date" required>
+                                        </label>
+                                        <label class="invoice-field">
+                                            <span>Due date</span>
+                                            <input id="invoice-due-date" name="dueDate" type="date" required>
+                                        </label>
+                                    </div>
+                                </section>
+
+                                <section class="invoice-form-section" aria-labelledby="customer-details-title">
+                                    <h3 id="customer-details-title">Bill to</h3>
+                                    <div class="invoice-form-grid">
+                                        <label class="invoice-field">
+                                            <span>Customer name</span>
+                                            <input name="customerName" type="text" autocomplete="organization"
+                                                placeholder="e.g. Neema Supplies" required>
+                                        </label>
+                                        <label class="invoice-field">
+                                            <span>Email address</span>
+                                            <input name="customerEmail" type="email" autocomplete="email"
+                                                placeholder="customer@example.com">
+                                        </label>
+                                        <label class="invoice-field">
+                                            <span>Phone number</span>
+                                            <input name="customerPhone" type="tel" autocomplete="tel"
+                                                placeholder="+255 ...">
+                                        </label>
+                                        <label class="invoice-field invoice-field-wide">
+                                            <span>Billing address</span>
+                                            <textarea name="customerAddress" rows="2"
+                                                placeholder="Street, city, and region"></textarea>
+                                        </label>
+                                    </div>
+                                </section>
+
+                                <section class="invoice-form-section" aria-labelledby="invoice-items-title">
+                                    <div class="invoice-section-heading">
+                                        <div>
+                                            <h3 id="invoice-items-title">Items</h3>
+                                            <p>Add the products or services included in this invoice.</p>
+                                        </div>
+                                        <button class="invoice-secondary-button" id="add-invoice-item" type="button">
+                                            <wa-icon name="plus"></wa-icon>
+                                            Add item
+                                        </button>
+                                    </div>
+                                    <div class="invoice-items-scroll">
+                                        <table class="invoice-items-table">
+                                            <thead>
+                                                <tr>
+                                                    <th scope="col">Description</th>
+                                                    <th scope="col">Qty</th>
+                                                    <th scope="col">Unit price (TZS)</th>
+                                                    <th scope="col">Amount (TZS)</th>
+                                                    <th scope="col"><span class="visually-hidden">Actions</span></th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="invoice-items">
+                                                <tr class="invoice-item-row">
+                                                    <td>
+                                                        <input class="item-description" name="itemDescription"
+                                                            type="text" aria-label="Item description"
+                                                            placeholder="Product or service" required>
+                                                    </td>
+                                                    <td>
+                                                        <input class="item-quantity" name="itemQuantity" type="number"
+                                                            min="0.01" step="0.01" value="1"
+                                                            aria-label="Item quantity" required>
+                                                    </td>
+                                                    <td>
+                                                        <input class="item-price" name="itemPrice" type="number"
+                                                            min="0" step="0.01" placeholder="0.00"
+                                                            aria-label="Unit price in TZS" required>
+                                                    </td>
+                                                    <td class="item-total">TZS 0</td>
+                                                    <td>
+                                                        <button class="invoice-remove-item-button" type="button"
+                                                            aria-label="Remove item">
+                                                            <wa-icon name="trash"></wa-icon>
+                                                        </button>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </section>
+
+                                <section class="invoice-bottom-grid" aria-label="Invoice totals and notes">
+                                    <label class="invoice-field invoice-notes-field">
+                                        <span>Notes</span>
+                                        <textarea name="notes" rows="4"
+                                            placeholder="Payment instructions or a note for your customer"></textarea>
+                                    </label>
+
+                                    <div class="invoice-totals">
+                                        <div class="invoice-total-row">
+                                            <span>Subtotal</span>
+                                            <strong id="invoice-subtotal">TZS 0</strong>
+                                        </div>
+                                        <label class="invoice-total-row invoice-total-control">
+                                            <span>Discount (%)</span>
+                                            <input id="invoice-discount" name="discountPercent" type="number"
+                                                min="0" max="100" step="0.01" value="0">
+                                            <strong id="invoice-discount-amount">- TZS 0</strong>
+                                        </label>
+                                        <label class="invoice-total-row invoice-total-control">
+                                            <span>Tax (%)</span>
+                                            <input id="invoice-tax" name="taxPercent" type="number" min="0"
+                                                max="100" step="0.01" value="0">
+                                            <strong id="invoice-tax-amount">TZS 0</strong>
+                                        </label>
+                                        <div class="invoice-total-row invoice-grand-total">
+                                            <span>Total due</span>
+                                            <strong id="invoice-total">TZS 0</strong>
+                                        </div>
+                                    </div>
+                                </section>
+
+                                <div class="invoice-form-footer">
+                                    <p id="invoice-feedback" class="invoice-feedback" role="status"
+                                        aria-live="polite"></p>
+                                    <div class="invoice-form-actions">
+                                        <button class="invoice-secondary-button" id="print-invoice" type="button">
+                                            <wa-icon name="print"></wa-icon>
+                                            Print
+                                        </button>
+                                        <button class="invoice-primary-button" type="submit">
+                                            <wa-icon name="floppy-disk"></wa-icon>
+                                            Save invoice
+                                        </button>
+                                    </div>
+                                </div>
+                        </form>
+                    </main>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <wa-tooltip for="nav-dashboard" placement="right" trigger="manual" data-mobile-menu-tooltip>Dashboard</wa-tooltip>
+    <wa-tooltip for="nav-invoices" placement="right" trigger="manual" data-mobile-menu-tooltip>Invoices</wa-tooltip>
+    <wa-tooltip for="nav-receipts" placement="right" trigger="manual" data-mobile-menu-tooltip>Receipts</wa-tooltip>
+    <wa-tooltip for="nav-customers" placement="right" trigger="manual" data-mobile-menu-tooltip>Customers</wa-tooltip>
+    <wa-tooltip for="nav-products" placement="right" trigger="manual" data-mobile-menu-tooltip>Products</wa-tooltip>
+    <wa-tooltip for="nav-reports" placement="right" trigger="manual" data-mobile-menu-tooltip>Reports</wa-tooltip>
+    <wa-tooltip for="nav-settings" placement="right" trigger="manual" data-mobile-menu-tooltip>Settings</wa-tooltip>
+
+    <script src="../scripts/mobile-menu.js"></script>
+    <script src="../scripts/new-invoice.js"></script>
+</body>
+
+</html>

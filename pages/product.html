@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../stylingComponents/Dashboard.css">
+
+    <!-- Required: default theme + autoloader -->
+    <link rel="stylesheet" href="https://ka-f.webawesome.com/webawesome@3.15.0/styles/themes/default.css" />
+    <script type="module" src="https://ka-f.webawesome.com/webawesome@3.15.0/webawesome.loader.js"></script>
+
+    <!-- Recommended: utility classes ("CSS Utilities") -->
+    <link rel="stylesheet" href="https://ka-f.webawesome.com/webawesome@3.15.0/styles/utilities.css" />
+
+    <!-- Optional: CSS reset ("Native Styles") -->
+    <link rel="stylesheet" href="https://ka-f.webawesome.com/webawesome@3.15.0/styles/native.css" />
+
+
+
+    <title>Products | RisitPro</title>
+</head>
+
+<body>
+    <div class="dashboard">
+        <div class="dashboard_wraper">
+            <div class="grid">
+                <div class="left_side">
+                    <div class="asideWra">
+                        <div class="logo">
+                            <wa-icon id="logo-icon" class="logo-icon" name="chart-line"></wa-icon>
+                            <span>RisitPro</span>
+                        </div>
+                        <div class="links">
+                            <a id="nav-dashboard" class="LinksButtons align-start" href="../index.html"
+                                aria-label="Dashboard">
+                                <wa-icon class="icons" name="house"></wa-icon>
+                                Dashboard
+                            </a>
+                            <a id="nav-invoices" class="LinksButtons align-start" href="./invoices.html"
+                                aria-label="Invoices">
+                                <wa-icon class="icons" name="file-invoice"></wa-icon>
+                                Invoices
+                            </a>
+                            <a id="nav-receipts" class="LinksButtons" href="./receipt.html" aria-label="Receipts">
+                                <wa-icon class="icons" name="receipt"></wa-icon>
+                                Receipts
+                            </a>
+                            <a id="nav-customers" class="LinksButtons align-start" href="./wateja.html"
+                                aria-label="Customers">
+                                <wa-icon class="icons" name="users"></wa-icon>
+                                Customers
+                            </a>
+                            <a id="nav-products" class="LinksButtons align-start" href="./product.html"
+                                aria-label="Products" aria-current="page">
+                                <wa-icon class="icons" name="box"></wa-icon>
+                                Products
+                            </a>
+                            <a id="nav-reports" class="LinksButtons" href="./riport.html" aria-label="Reports">
+                                <wa-icon class="icons" name="file"></wa-icon>
+                                Reports
+                            </a>
+                            <a id="nav-settings" class="LinksButtons align-start" href="./settings.html"
+                                aria-label="Settings">
+                                <wa-icon class="icons" name="gear"></wa-icon>
+                                Settings
+                            </a>
+
+
+                        </div>
+                        <div class="asideFooter">
+                            <wa-card class="brand-card card">
+                                <div slot="header">George Shop</div>
+                                Dar es salaam , Tanzania
+                            </wa-card>
+                        </div>
+                    </div>
+                    <wa-button id="menu-toggle" class="menu-toggle" appearance="plain" size="s" aria-label="Collapse menu"
+                        aria-expanded="true">
+                        <wa-icon class="menu-toggle-icon" name="bars"></wa-icon>
+                    </wa-button>
+                </div>
+                <div class="right_side">
+                    <div class="top">
+
+                        <div class="text">
+                            <h3>Products</h3>
+                            <p class="dates">Price & Stocks</p>
+                        </div>
+                        <div class="composure">
+                            <div class="search-group" role="search">
+                                <wa-input id="product-search" width="100%" placeholder="Search products..."
+                                    aria-label="Search products" size="s" appearance="filled-outline">
+                                    <wa-icon name="magnifying-glass" slot="start"></wa-icon>
+                                </wa-input>
+                                <wa-button id="product-search-button" class="search-button" type="button"
+                                    appearance="filled" variant="brand" aria-label="Search products">
+                                    <wa-icon slot="start" name="magnifying-glass"></wa-icon>
+                                    Search
+                                </wa-button>
+                            </div>
+                        </div>
+                        <a class="new-invoice-button" href="./nem_Invoice.html">
+                            <wa-icon name="plus"></wa-icon>
+                            New Products
+                        </a>
+
+                    </div>
+                    <main class="dashboard-content">
+                       
+                        <div class="dataTable">
+                            <wa-card class="data-table-card">
+                                <div slot="header" class="data-table-header">
+                                    <div>
+                                        <h2>Products</h2>
+                                        <p>Product inventory and stock levels</p>
+                                    </div>
+                                </div>
+                                <div class="data-table-scroll">
+                                    <table class="invoice-table">
+                                        <caption class="visually-hidden">Product inventory and stock levels</caption>
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">Product</th>
+                                                <th scope="col">Product Type</th>
+                                                <th scope="col">Price</th>
+                                                <th scope="col">Quantity</th>
+                                                <th scope="col">Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td class="invoice-number">Sukari</td>
+                                                <td>Sukari</td>
+                                                <td>TZS 2,800</td>
+                                                <td>120 kg</td>
+                                                <td><span class="invoice-status is-paid">Available</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Mchele</td>
+                                                <td>Mchele</td>
+                                                <td>TZS 2,500</td>
+                                                <td>85 kg</td>
+                                                <td><span class="invoice-status is-pending">Low Stock</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Mafuta ya kupikia</td>
+                                                <td>Mafuta ya kupikia</td>
+                                                <td>TZS 6,500</td>
+                                                <td>48 L</td>
+                                                <td><span class="invoice-status is-overdue">Out of Stock</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Unga wa mahindi</td>
+                                                <td>Unga wa mahindi</td>
+                                                <td>TZS 2,200</td>
+                                                <td>64 kg</td>
+                                                <td><span class="invoice-status is-paid">Available</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Maharage</td>
+                                                <td>Maharage</td>
+                                                <td>TZS 3,000</td>
+                                                <td>42 kg</td>
+                                                <td><span class="invoice-status is-paid">Available</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Chumvi</td>
+                                                <td>Chumvi</td>
+                                                <td>TZS 800</td>
+                                                <td>25 kg</td>
+                                                <td><span class="invoice-status is-paid">Available</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Sabuni ya kufulia</td>
+                                                <td>Sabuni ya kufulia</td>
+                                                <td>TZS 1,200</td>
+                                                <td>36 vipande</td>
+                                                <td><span class="invoice-status is-paid">Available</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Majani ya chai</td>
+                                                <td>Majani ya chai</td>
+                                                <td>TZS 3,500</td>
+                                                <td>18 kg</td>
+                                                <td><span class="invoice-status is-pending">Low Stock</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Maziwa ya unga</td>
+                                                <td>Maziwa ya unga</td>
+                                                <td>TZS 8,000</td>
+                                                <td>30 pakiti</td>
+                                                <td><span class="invoice-status is-paid">Available</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="invoice-number">Maji ya chupa</td>
+                                                <td>Maji ya chupa</td>
+                                                <td>TZS 1,000</td>
+                                                <td>60 chupa</td>
+                                                <td><span class="invoice-status is-paid">Available</span></td>
+                                            </tr>
+                                            <tr><td class="invoice-number">Unga wa ngano</td><td>Unga wa ngano</td><td>TZS 2,500</td><td>45 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Unga wa dona</td><td>Unga wa dona</td><td>TZS 2,000</td><td>28 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Unga wa muhogo</td><td>Unga wa muhogo</td><td>TZS 2,800</td><td>20 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Unga wa ulezi</td><td>Unga wa ulezi</td><td>TZS 3,500</td><td>15 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Mchele wa pilau</td><td>Mchele wa pilau</td><td>TZS 3,200</td><td>35 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Dengu</td><td>Dengu</td><td>TZS 3,500</td><td>22 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Choroko</td><td>Choroko</td><td>TZS 3,200</td><td>18 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Kunde</td><td>Kunde</td><td>TZS 3,000</td><td>16 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Njugu mawe</td><td>Njugu mawe</td><td>TZS 3,500</td><td>25 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Njugu karanga</td><td>Njugu karanga</td><td>TZS 4,000</td><td>12 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Ufuta</td><td>Ufuta</td><td>TZS 5,000</td><td>10 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Mahindi makavu</td><td>Mahindi makavu</td><td>TZS 1,800</td><td>50 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mbegu za maboga</td><td>Mbegu za maboga</td><td>TZS 6,000</td><td>8 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Mbaazi</td><td>Mbaazi</td><td>TZS 3,500</td><td>20 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Njegere</td><td>Njegere</td><td>TZS 4,000</td><td>14 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Viazi mviringo</td><td>Viazi mviringo</td><td>TZS 1,500</td><td>40 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Vitunguu</td><td>Vitunguu</td><td>TZS 2,000</td><td>30 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Nyanya</td><td>Nyanya</td><td>TZS 2,500</td><td>18 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Karoti</td><td>Karoti</td><td>TZS 2,000</td><td>25 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Ndizi</td><td>Ndizi</td><td>TZS 1,000</td><td>60 mkungu</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Ndimu</td><td>Ndimu</td><td>TZS 300</td><td>80 moja</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Kitunguu saumu</td><td>Kitunguu saumu</td><td>TZS 8,000</td><td>6 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Tangawizi</td><td>Tangawizi</td><td>TZS 5,000</td><td>9 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Pilipili kavu</td><td>Pilipili kavu</td><td>TZS 7,000</td><td>12 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Pilipili manga</td><td>Pilipili manga</td><td>TZS 12,000</td><td>5 kg</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Viungo vya pilau</td><td>Viungo vya pilau</td><td>TZS 1,000</td><td>40 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Chumvi ya mezani</td><td>Chumvi ya mezani</td><td>TZS 500</td><td>70 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mafuta ya alizeti</td><td>Mafuta ya alizeti</td><td>TZS 7,000</td><td>36 L</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mafuta ya mawese</td><td>Mafuta ya mawese</td><td>TZS 5,500</td><td>24 L</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mafuta ya nazi</td><td>Mafuta ya nazi</td><td>TZS 8,000</td><td>12 L</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Siagi</td><td>Siagi</td><td>TZS 4,500</td><td>20 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Asali</td><td>Asali</td><td>TZS 10,000</td><td>15 chupa</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Siki</td><td>Siki</td><td>TZS 2,000</td><td>18 L</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Nyanya za kopo</td><td>Nyanya za kopo</td><td>TZS 2,500</td><td>32 kopo</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mchuzi wa nyanya</td><td>Mchuzi wa nyanya</td><td>TZS 3,000</td><td>24 chupa</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Ketchup</td><td>Ketchup</td><td>TZS 4,000</td><td>18 chupa</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mayonesi</td><td>Mayonesi</td><td>TZS 5,000</td><td>12 chupa</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Mchuzi wa soya</td><td>Mchuzi wa soya</td><td>TZS 3,500</td><td>15 chupa</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Tambi</td><td>Tambi</td><td>TZS 1,500</td><td>45 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Spaghetti</td><td>Spaghetti</td><td>TZS 2,000</td><td>30 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Macaroni</td><td>Macaroni</td><td>TZS 2,000</td><td>25 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Noodles</td><td>Noodles</td><td>TZS 1,000</td><td>50 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Biskuti tamu</td><td>Biskuti tamu</td><td>TZS 1,000</td><td>40 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Biskuti za chumvi</td><td>Biskuti za chumvi</td><td>TZS 1,200</td><td>28 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Peremende</td><td>Peremende</td><td>TZS 500</td><td>100 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Chokoleti</td><td>Chokoleti</td><td>TZS 1,500</td><td>24 vipande</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Karanga zilizokaangwa</td><td>Karanga zilizokaangwa</td><td>TZS 2,000</td><td>20 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mahindi ya kupukuchua</td><td>Mahindi ya kupukuchua</td><td>TZS 2,000</td><td>16 pakiti</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Shayiri</td><td>Shayiri</td><td>TZS 5,000</td><td>12 pakiti</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Unga wa chapati</td><td>Unga wa chapati</td><td>TZS 2,500</td><td>20 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Unga wa mandazi</td><td>Unga wa mandazi</td><td>TZS 2,500</td><td>18 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Poda ya kuokea</td><td>Poda ya kuokea</td><td>TZS 1,000</td><td>24 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Hamira</td><td>Hamira</td><td>TZS 1,000</td><td>20 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Soda ya kuokea</td><td>Soda ya kuokea</td><td>TZS 800</td><td>16 pakiti</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Mayai</td><td>Mayai</td><td>TZS 9,000</td><td>15 trei</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Mkate mweupe</td><td>Mkate mweupe</td><td>TZS 1,500</td><td>20 mikate</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mkate wa ngano</td><td>Mkate wa ngano</td><td>TZS 2,000</td><td>12 mikate</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Maziwa fresh</td><td>Maziwa fresh</td><td>TZS 2,500</td><td>24 L</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Maziwa ya kopo</td><td>Maziwa ya kopo</td><td>TZS 3,500</td><td>18 kopo</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mtindi</td><td>Mtindi</td><td>TZS 2,000</td><td>12 L</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Juisi ya embe</td><td>Juisi ya embe</td><td>TZS 2,000</td><td>30 L</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Soda ya kola</td><td>Soda ya kola</td><td>TZS 1,000</td><td>48 chupa</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Soda ya chungwa</td><td>Soda ya chungwa</td><td>TZS 1,000</td><td>36 chupa</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Kinywaji cha kuongeza nguvu</td><td>Kinywaji cha kuongeza nguvu</td><td>TZS 2,000</td><td>18 kopo</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Maji ya kunywa</td><td>Maji ya kunywa</td><td>TZS 500</td><td>72 chupa</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Kahawa</td><td>Kahawa</td><td>TZS 4,500</td><td>16 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Kakao</td><td>Kakao</td><td>TZS 3,500</td><td>12 pakiti</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Sabuni ya kuogea</td><td>Sabuni ya kuogea</td><td>TZS 1,000</td><td>60 vipande</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Sabuni ya maji</td><td>Sabuni ya maji</td><td>TZS 3,000</td><td>20 L</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Sabuni ya unga</td><td>Sabuni ya unga</td><td>TZS 4,000</td><td>25 kg</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Dawa ya kuondoa madoa</td><td>Dawa ya kuondoa madoa</td><td>TZS 3,500</td><td>12 L</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Kilainishi cha nguo</td><td>Kilainishi cha nguo</td><td>TZS 3,000</td><td>16 L</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Sabuni ya vyombo</td><td>Sabuni ya vyombo</td><td>TZS 2,500</td><td>20 L</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Sponji</td><td>Sponji</td><td>TZS 500</td><td>40 moja</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Tishu</td><td>Tishu</td><td>TZS 1,000</td><td>30 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Taulo za karatasi</td><td>Taulo za karatasi</td><td>TZS 2,000</td><td>18 pakiti</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Kisafishaji cha choo</td><td>Kisafishaji cha choo</td><td>TZS 3,500</td><td>12 chupa</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Kisafisha hewa</td><td>Kisafisha hewa</td><td>TZS 4,000</td><td>15 chupa</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Dawa ya meno</td><td>Dawa ya meno</td><td>TZS 2,500</td><td>24 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mswaki</td><td>Mswaki</td><td>TZS 1,500</td><td>30 moja</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mafuta ya ngozi</td><td>Mafuta ya ngozi</td><td>TZS 3,000</td><td>18 chupa</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Losheni</td><td>Losheni</td><td>TZS 4,500</td><td>16 chupa</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Shampuu</td><td>Shampuu</td><td>TZS 5,000</td><td>14 chupa</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Mafuta ya nywele</td><td>Mafuta ya nywele</td><td>TZS 3,000</td><td>20 chupa</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Pedi</td><td>Pedi</td><td>TZS 3,000</td><td>22 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Diapers</td><td>Diapers</td><td>TZS 8,000</td><td>10 pakiti</td><td><span class="invoice-status is-pending">Low Stock</span></td></tr>
+                                            <tr><td class="invoice-number">Pamba</td><td>Pamba</td><td>TZS 1,500</td><td>16 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Viberiti</td><td>Viberiti</td><td>TZS 200</td><td>100 boksi</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Mishumaa</td><td>Mishumaa</td><td>TZS 1,000</td><td>24 pakiti</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                            <tr><td class="invoice-number">Betri</td><td>Betri</td><td>TZS 1,500</td><td>30 jozi</td><td><span class="invoice-status is-paid">Available</span></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </wa-card>
+                        </div>
+                    </main>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <wa-tooltip for="nav-dashboard" placement="right" trigger="manual" data-mobile-menu-tooltip>Dashboard</wa-tooltip>
+    <wa-tooltip for="nav-invoices" placement="right" trigger="manual" data-mobile-menu-tooltip>Invoices</wa-tooltip>
+    <wa-tooltip for="nav-receipts" placement="right" trigger="manual" data-mobile-menu-tooltip>Receipts</wa-tooltip>
+    <wa-tooltip for="nav-customers" placement="right" trigger="manual" data-mobile-menu-tooltip>Customers</wa-tooltip>
+    <wa-tooltip for="nav-products" placement="right" trigger="manual" data-mobile-menu-tooltip>Products</wa-tooltip>
+    <wa-tooltip for="nav-reports" placement="right" trigger="manual" data-mobile-menu-tooltip>Reports</wa-tooltip>
+    <wa-tooltip for="nav-settings" placement="right" trigger="manual" data-mobile-menu-tooltip>Settings</wa-tooltip>
+
+    <script src="../scripts/mobile-menu.js"></script>
+    <script src="../scripts/bidhaa.js"></script>
+</body>
+
+</html>

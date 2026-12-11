@@ -1,0 +1,324 @@
+.dataTable{
+    display: flex;
+}
+
+        .card-basic {
+            max-width: 500px;
+            width: 90%;
+            margin: 0 auto;
+            border: 1px solid rgba(0, 0, 0, 0.219);
+            background: rgb(238, 238, 238);
+            text-align: center;
+        }
+
+        .card-basic::part(body) {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            padding: clamp(1rem, 5vw, 5rem);
+        }
+
+        .card-basic wa-icon {
+            margin-bottom: 0;
+            color: green;
+            font-size: 5rem;
+        }
+
+        .texts {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .texts h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .texts span {
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .title {
+            margin-top: 0;
+            
+        }
+
+        .title h1 {
+            font-weight:bold;
+        }
+
+        .customerDetails {
+            width: 100%;
+            margin: 0;
+            padding: 1rem 0;
+            border-top: 1px dashed rgba(0, 0, 0, 0.219);
+            border-bottom: 1px dashed rgba(0, 0, 0, 0.219);
+        }
+
+        .customerData {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            width: 100%;
+        }
+
+        .customerData span {
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .receiptFooter {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #666;
+        }
+
+        .receipt-history-content {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 25rem);
+            align-items: start;
+            gap: 1.25rem;
+        }
+
+        .receipt-history-card {
+            width: 100%;
+            max-width: none;
+            margin: 0;
+        }
+
+        .receipt-list-column {
+            display: flex;
+            min-width: 0;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .card-receipt {
+            display: flex;
+            min-width: 0;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            width: 100%;
+        }
+
+        .card-receipt > .card-basic {
+            width: 100%;
+            max-width: 25rem;
+            margin: 0;
+        }
+
+        .ActionButton {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+            width: 100%;
+            max-width: 25rem;
+        }
+
+        .ActionButton wa-button {
+            flex: 0 1 auto;
+        }
+
+        .ActionButton wa-button::part(base),
+        .ActionButton wa-button::part(button) {
+            gap: 0.5rem;
+            color: var(--primary-soft);
+            background: var(--primary);
+            border: 1px solid var(--primary);
+            border-radius: 0.5rem;
+            padding: 0.625rem 1rem;
+            height: 3rem;
+            line-height: 1.6;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .ActionButton wa-button:hover::part(base),
+        .ActionButton wa-button:hover::part(button) {
+            background: var(--primary-dark);
+            border-color: var(--primary-dark);
+        }
+
+        .receipt-action-status {
+            max-width: 25rem;
+            color: var(--muted);
+            font-size: 0.875rem;
+            text-align: center;
+        }
+
+        .receipt-action-status:empty {
+            display: none;
+        }
+
+        .receipt-row {
+            cursor: pointer;
+            transition: background-color 150ms ease;
+        }
+
+        .receipt-row[aria-pressed="true"] {
+            background: color-mix(in srgb, var(--primary) 8%, var(--bg));
+        }
+
+        .receipt-history-content > .pagnation {
+            grid-column: 1 / -1;
+            display: flex;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .receipt-history-content > .pagnation wa-pagination {
+            width: fit-content;
+            max-width: 100%;
+            margin-inline: auto;
+        }
+
+        .receipt-list-column > wa-card,
+        .card-receipt > .card-basic::part(body) {
+            align-items: stretch;
+            gap: 1rem;
+            padding: clamp(1rem, 3vw, 2rem);
+        }
+
+        .card-receipt > .card-basic wa-icon {
+            align-self: center;
+            margin: 0;
+            font-size: 3.5rem;
+        }
+
+        .card-receipt > .card-basic .texts {
+            align-self: center;
+            gap: 0.35rem;
+        }
+
+        .card-receipt > .card-basic .texts h3 {
+            font-size: 1.25rem;
+        }
+
+        .card-receipt > .card-basic .title {
+            width: 100%;
+            padding: 1rem 0;
+            border-top: 1px dashed var(--border);
+            border-bottom: 1px dashed var(--border);
+        }
+
+        .card-receipt > .card-basic .title h1 {
+            color: var(--primary);
+            font-size: clamp(1.2rem, 5vw, 1.25rem);
+            overflow-wrap: anywhere;
+        }
+
+        .card-receipt > .card-basic .customerData {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            align-items: start;
+            gap: 0.75rem;
+            padding: 0.5rem 0;
+            text-align: left;
+        }
+
+        .card-receipt > .card-basic .customerData span:first-child {
+            color: var(--muted);
+        }
+
+        .card-receipt > .card-basic .customerData span:last-child {
+            font-weight: 600;
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+        .card-receipt > .card-basic .receiptFooter {
+            width: 100%;
+            padding-top: 0.75rem;
+            border-top: 1px dashed var(--border);
+            font-size: 0.875rem;
+            text-align: center;
+        }
+        
+
+        @media (max-width: 1200px) {
+            .receipt-history-content {
+                grid-template-columns: 1fr;
+            }
+
+            .card-receipt {
+                width: min(100%, 25rem);
+                max-width: 25rem;
+                justify-self: center;
+            }
+        }
+
+        @media (max-width: 687px) {
+            .receipt-history-content {
+                gap: 0.75rem;
+            }
+
+            .receipt-history-card .data-table-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .receipt-list-column .data-table-scroll {
+                overflow-x: auto;
+                overscroll-behavior-x: contain;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .receipt-list-column .invoice-table {
+                min-width: 34rem;
+            }
+
+            .card-receipt > .card-basic::part(body) {
+                padding: 1rem;
+            }
+
+            .receipt-history-content > .pagnation {
+                overflow-x: auto;
+            }
+
+            .customerData {
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+
+            .customerData span:last-child {
+                overflow-wrap: anywhere;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card-receipt > .card-basic::part(body) {
+                gap: 0.875rem;
+                padding: 0.875rem;
+            }
+
+            .card-receipt > .card-basic .texts h3 {
+                font-size: 1.1rem;
+            }
+
+            .card-receipt > .card-basic .title {
+                padding: 0.75rem 0;
+            }
+
+            .card-receipt > .card-basic .title h1 {
+                font-size: 1.25rem;
+            }
+
+            .card-receipt > .card-basic .customerData {
+                grid-template-columns: 1fr;
+                gap: 0.15rem;
+                padding: 0.4rem 0;
+            }
+
+            .card-receipt > .card-basic .customerData span:first-child {
+                font-size: 0.75rem;
+            }
+
+            .card-receipt > .card-basic .customerData span:last-child {
+                font-size: 0.875rem;
+                text-align: left;
+            }
+        }
